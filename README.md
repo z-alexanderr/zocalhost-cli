@@ -13,7 +13,18 @@
 
 ## Get started
 
-Python 3.10 or newer is required. Install from this source directory (prefer a virtual environment or pipx):
+Install with one command:
+
+```sh
+curl -fsSL https://zocalho.st/cli | sh
+```
+
+The installer verifies the release checksum, creates an isolated Python environment, installs the dependencies, and creates the `zocalhost` launcher. No sudo or pipx is required. The POSIX-shell installer supports Linux, macOS, iSH, WSL and Windows Git Bash with Python 3.10+ installed. Bash works as well.
+
+If the installer prints a PATH command, run it in your current terminal (new shells will pick up the updated path).
+
+<details>
+<summary>Manual install (optional)</summary>
 
 ```sh
 python3 -m venv .venv
@@ -23,6 +34,8 @@ zocalhost --version
 ```
 
 On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`.
+
+</details>
 
 ### Sign in
 
