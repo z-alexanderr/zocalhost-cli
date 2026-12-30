@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zocalhost-cli"
+version = "0.1.0"
+description = "Zocalhost local HTTP tunnels"
+requires-python = ">=3.10"
+dependencies = ["websockets>=14,<17"]
+
+[project.scripts]
+zocalhost = "zocalhost:main"
+
+[tool.setuptools]
+py-modules = ["zocalhost"]
+
