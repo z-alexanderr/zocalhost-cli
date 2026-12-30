@@ -20,7 +20,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs): return None
 OPENER = urllib.request.build_opener(NoRedirect)
 def api(url, *, method="GET", token=None, data=None, form=None):
-    headers={"Accept":"application/json","User-Agent":"zocalhost-cli/0.1.0"}
+    headers={"Accept":"application/json","User-Agent":"zocalhost-cli/0.1.1"}
     if token: headers["Authorization"]="Bearer "+token
     if form is not None: data=urllib.parse.urlencode(form).encode();headers["Content-Type"]="application/x-www-form-urlencoded"
     elif data is not None: data=json.dumps(data).encode();headers["Content-Type"]="application/json"
@@ -161,7 +161,7 @@ async def run_tunnel(port,name,token,relay=RELAY):
             await asyncio.gather(*tasks,return_exceptions=True)
 def main():
     parser=argparse.ArgumentParser(prog="zocalhost",description="Zocalhost local HTTP tunnels (beta)")
-    parser.add_argument("--version",action="version",version="zocalhost 0.1.0")
+    parser.add_argument("--version",action="version",version="zocalhost 0.1.1")
     sub=parser.add_subparsers(dest="command",required=True)
     lg=sub.add_parser("login");lg.add_argument("--no-browser",action="store_true")
     sub.add_parser("logout");sub.add_parser("list")

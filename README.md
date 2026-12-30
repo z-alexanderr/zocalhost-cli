@@ -4,8 +4,8 @@
   <p><strong>Your localhost. Everywhere.</strong></p>
   <p>Expose your local HTTP server with a name you choose.</p>
   <p>
-    <img src="assets/badge-beta.svg" alt="v0.1.0 beta">
-    <img src="assets/badge-python.svg" alt="Python 3.10+">
+    <img src="assets/badge-beta.svg" alt="v0.1.1 beta">
+    <img src="assets/badge-python.svg" alt="Python 3.9+">
     <a href="https://zocalho.st">Website ↗</a>
   </p>
   <img src="assets/terminal.svg" width="740" alt="Example Zocalhost terminal session">
@@ -19,7 +19,7 @@ Install with one command:
 curl -fsSL https://zocalho.st/cli | sh
 ```
 
-The installer verifies the release checksum, creates an isolated Python environment, installs the dependencies, and creates the `zocalhost` launcher. No sudo or pipx is required. The POSIX-shell installer supports Linux, macOS, iSH, WSL and Windows Git Bash with Python 3.10+ installed. Bash works as well.
+The installer downloads a checksum-verified Python zipapp with its WebSocket dependency bundled and creates the `zocalhost` launcher. It does not require pip, venv or a compiler. No sudo or pipx is required. The POSIX-shell installer supports Linux, macOS, iSH, WSL and Windows Git Bash with Python 3.9+ installed. Bash works as well.
 
 If the installer prints a PATH command, run it in your current terminal (new shells will pick up the updated path).
 
